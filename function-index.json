@@ -1,0 +1,8 @@
+{
+  "package": "rolldown",
+  "functions": {
+    "scrollama": "manual/scrollama.html",
+    "scrollama_sidebar": "manual/scrollama.html",
+    "scrollama_setup": "manual/scrollama.html"
+  }
+}
